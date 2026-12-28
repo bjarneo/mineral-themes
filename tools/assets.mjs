@@ -1,6 +1,6 @@
-// Writes the derived files that the site, the README and the Aether links use:
+// Writes the derived files that the site, the README and the Aether command use:
 //
-//   site/assets/aether/<theme>/<variant>/*.jpg   3840x2160 copies for Aether links
+//   site/assets/aether/<theme>/<variant>/*.jpg   3840x2160 copies for the Aether command
 //   site/assets/bg/<theme>/<variant>/*.webp      1440x810 previews for the site, and the
 //                                                first frame of each video as its poster
 //   site/assets/thumbs/<theme>/<variant>.webp    640x360 specimen crops for the cards
@@ -10,7 +10,7 @@
 //
 //   node tools/assets.mjs
 //
-// Aether stops a download after 60 seconds, so its links use the smaller
+// Aether stops a download after 60 seconds, so its command uses the smaller
 // copies. The script skips files that are newer than their source.
 // Needs `magick` and `ffmpeg` on PATH. Run it after tools/photo.mjs,
 // tools/render.mjs, tools/glint.mjs and tools/capture.sh. The screenshots
